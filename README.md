@@ -1,2 +1,2 @@
-# tshephang
-My personal repository
+# About me
+
